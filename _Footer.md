@@ -59,6 +59,7 @@ Cuando se calcula el calendario de un sprint se estima el esfuerzo en tiempo ide
 Las práctica y las herramientas anteriormebte vistas no funcionan sin la ayuda de unos principios y valores. No son pautas que garantizan resultados efectivos .
 Los modelos de gestión dacilitan el desarrollo de estos principios y valores, y estos ddepednden de cada empresa.
 El objetivo es que la organización sea ágil, capaz de avanzar en situaciones de trabajo tanto innnovadoras como inestables.
+
 **Principios**:
 - **Entrega de valor:** entrega temprana y continua con valor al cliente.
 - **Mejora continua:** reflexión sobre los métodos de trabajo (efectividad y adaptación), así como la mejora de los productos y servicios.
@@ -68,3 +69,6 @@ El objetivo es que la organización sea ágil, capaz de avanzar en situaciones d
 - **Operativa visible:** se comparte la información para facilitar la colaboración e identificar problemas de forma temprana.
 - **Cadencia y sincronización global:** cuando se sincronizan varios equipos que trabajan en productos o servicios relacionados para fijar reuniones y fechas de entrega.
 - **Personas sobre procesos:** inteligencia colectiva del equipo que recae en la calidad del producto.
+
+La cultura de la empresa se basa en sus características organizacionales y de gobernanza que peden acelerar o frenar el desarrollo de la agilidad.
+Los principios ágiles: asertividad, valoración del talento, claridad, confianza y muchos ,ás dan como resultado inteligencia colectiva y valores innnovadores.
