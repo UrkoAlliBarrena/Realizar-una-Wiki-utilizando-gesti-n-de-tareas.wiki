@@ -77,7 +77,7 @@ El objetivo es que la organización sea ágil, capaz de avanzar en situaciones d
 - **Personas sobre procesos:** inteligencia colectiva del equipo que recae en la calidad del producto.
 
 La cultura de la empresa se basa en sus características organizacionales y de gobernanza que peden acelerar o frenar el desarrollo de la agilidad.
-Los principios ágiles: asertividad, valoración del talento, claridad, confianza y muchos ,ás dan como resultado inteligencia colectiva y valores innnovadores.
+Los principios ágiles: asertividad, valoración del talento, claridad, confianza y muchos las dan como resultado inteligencia colectiva y valores innnovadores.
 ### 3.2. Valores
 ### 3.3. Las personas y sus roles
 ### 3.4. Artefactos
