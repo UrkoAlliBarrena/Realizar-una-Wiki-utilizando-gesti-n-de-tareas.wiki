@@ -1,9 +1,13 @@
-****SCRUM MASTER****
+# SCRUM MASTER
+## 1. INTRODUCCIÓN
+### 1.1. Agilidad
+### 1.2. El Manifiesto Ágil
+### 1.3. Desmontando la gestión de proyectos
+### 1.4. Diferenciando prácticas de principios y valores
+## 2. EL CICLO SCRUM
 
-**EL CICLO SCRUM**
 
-
-Herramientas elementales que ayudan a los roles durante los eventos. 
+### Herramientas elementales que ayudan a los roles durante los eventos. 
 `Artefactos extendidos`
 * Pila de producto: prioriza todo aquello que quiere el cliente, supone trabajo par el equipo. Información que evoluciona y mantiene la comunicación. Organizadas según nivel de urgencia.
 * Pila del sprint: lista para monitorizar el avance, vigilar riesgos y problemas. Pertenece a los desarrolladores. Debe marcar el avance hacia el producto final.
