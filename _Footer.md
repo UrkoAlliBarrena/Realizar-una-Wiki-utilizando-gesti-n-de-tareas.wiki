@@ -1,3 +1,8 @@
+****SCRUM MASTER****
+
+**EL CICLO SCRUM**
+
+
 Herramientas elementales que ayudan a los roles durante los eventos. 
 `Artefactos extendidos`
 * Pila de producto: prioriza todo aquello que quiere el cliente, supone trabajo par el equipo. Información que evoluciona y mantiene la comunicación. Organizadas según nivel de urgencia.
@@ -28,3 +33,22 @@ Dividir la reunión en dos partes:
 - **Scrum diario:** reunión diaria breve en la cual los desarrolladores sincronizan el trabajo y organizan el trabajo par las próximas 24h. El resultado es la pila del sprint y el gráfico  de avance actualizados. Cada miembro explica lo que ha logrado hasta el momento. Reunión de comunicación entre el equipo.
 - **Revisión del sprint:** reunión al final del sprint para enseñar el incremento y aceptar sugerencias. Asiste todo el personal. Los desarrolladores presentan la comparación entre lo que planificaron y lo que se ha desarrollado.
 - **Retrospectiva del sprint:**  reunión tras la revisión de cada sprint. El equipo reflexiona sobre su forma de trabajar. Se centra en el marco del trabajo, en el "cómo". Participa todo el equipo.
+
+Las herramientas de estimación desean poder planificar la duración de cada sprint de una forma realista, mantener el ritmo del avance, sincronizar el equipo y cerrar fechas de entrega. Se mide el trabajo que queda y se emplean unidades relativas.
+Necesario medir el trabajo para registrar lo que ya se ha hecho o para saber cuál es el que se debe realizar. Medir el trabajo ya realizado se puede hacer mediante:
+- Historias completadas 
+- Tiempo de trabajo
+
+La gestión ágil de proyectos resta el trabajo hecho con el tiempo previsto. El grado de avance se determina por el trabajo que queda pendiente.
+Scrum mide el trabajo:
+- Para estimar el esfuerzo y el tiempo previstos para realizar las actividades mandadas.
+-  Para determinar el grado de avance del proyecto, enfatizando en cada sprint.
+
+**Unidades relativas**
+Tiempo relativo para una misma tarea realizada por diferentes personas dependiendo de las circunstancias.  
+La unidad es el "punto". Cada organización elige su "punto" según sus circunstancias y criterio. 
+El punto estima la duración  y la dificultad de una tarea comparándola con otra ya conocida.
+Se puede estimar la velocidad ya que es igual a la cantidad de trabajo realizado por el equipo en un sprint.
+
+**Tiempo real y tiempo ideal**
+Cuando se calcula el calendario de un sprint se estima el esfuerzo en tiempo ideal, sin ninguna oposición o distracción. El tiempo real tiene en cuenta todos lo factores que pueden afectar a la duración de un sprint.
