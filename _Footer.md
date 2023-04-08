@@ -10,21 +10,28 @@
 ### 2.3. Artefactos
 
 Herramientas elementales que ayudan a los roles durante los eventos. 
+
 `Artefactos extendidos`
-* Pila de producto: prioriza todo aquello que quiere el cliente, supone trabajo par el equipo. Información que evoluciona y mantiene la comunicación. Organizadas según nivel de urgencia.
-* Pila del sprint: lista para monitorizar el avance, vigilar riesgos y problemas. Pertenece a los desarrolladores. Debe marcar el avance hacia el producto final.
+
+**Pila de producto:** prioriza todo aquello que quiere el cliente, supone trabajo par el equipo. Información que evoluciona y mantiene la comunicación. Organizadas según nivel de urgencia.
+**Pila del sprint:** lista para monitorizar el avance, vigilar riesgos y problemas. Pertenece a los desarrolladores. Debe marcar el avance hacia el producto final.
+
 `Otros artefactos`
-*Gráfico de avance: trabajo pendiente y velocidad de realización de las tareas
-*Gráfico de producto: mide cuánto se ha completado.
-*Definition of Ready: una historia se encuentra lista para ser descompuesta en tareas e incluida en un sprint.
-*Definition of Done: trabajo terminado 
-`Incremento`: parte del producto producida en un sprint que se considera entregable al cliente.
+
+**Gráfico de avance:** trabajo pendiente y velocidad de realización de las tareas
+**Gráfico de producto:** mide cuánto se ha completado.
+**Definition of Ready:** una historia se encuentra lista para ser descompuesta en tareas e incluida en un sprint.
+**Definition of Done:** trabajo terminado 
+
+`Incremento`
+
+Parte del producto producida en un sprint que se considera entregable al cliente.
 Información que evoluciona y mantiene la comunicación. Organizadas según nivel de 
 Prácticas y actividades que forman la rutina de trabajo en scrum: 
 
--Sprint: parte fundamental , se divide el trabajo en sprints que tienen que mantener un ritmo de avance continuo, que no supere las 4 semanas. Se puede explicar como la construcción del incremento.
+**-Sprint:** parte fundamental , se divide el trabajo en sprints que tienen que mantener un ritmo de avance continuo, que no supere las 4 semanas. Se puede explicar como la construcción del incremento.
 
--Reunión de planificación del sprint: reunión que marca el inicio de cada sprint. Su base son las prioridades y necesidades del cliente. Responde a estas cuestiones: 
+**-Reunión de planificación del sprint:** reunión que marca el inicio de cada sprint. Su base son las prioridades y necesidades del cliente. Responde a estas cuestiones: 
 
                    - ¿Por qué es valioso el sprint?
                    - ¿Qué se puede hacer en el sprint?
@@ -51,13 +58,13 @@ Scrum mide el trabajo:
 - Para estimar el esfuerzo y el tiempo previstos para realizar las actividades mandadas.
 -  Para determinar el grado de avance del proyecto, enfatizando en cada sprint.
 
-**Unidades relativas**
+**Unidades relativas**:
 Tiempo relativo para una misma tarea realizada por diferentes personas dependiendo de las circunstancias.  
 La unidad es el "punto". Cada organización elige su "punto" según sus circunstancias y criterio. 
 El punto estima la duración  y la dificultad de una tarea comparándola con otra ya conocida.
 Se puede estimar la velocidad ya que es igual a la cantidad de trabajo realizado por el equipo en un sprint.
 
-**Tiempo real y tiempo ideal**
+**Tiempo real y tiempo ideal**:
 Cuando se calcula el calendario de un sprint se estima el esfuerzo en tiempo ideal, sin ninguna oposición o distracción. El tiempo real tiene en cuenta todos lo factores que pueden afectar a la duración de un sprint.
 
 ## 3. PRINCIPIOS Y VALORES SCRUM
@@ -76,9 +83,11 @@ El objetivo es que la organización sea ágil, capaz de avanzar en situaciones d
 - **Cadencia y sincronización global:** cuando se sincronizan varios equipos que trabajan en productos o servicios relacionados para fijar reuniones y fechas de entrega.
 - **Personas sobre procesos:** inteligencia colectiva del equipo que recae en la calidad del producto.
 
-La cultura de la empresa se basa en sus características organizacionales y de gobernanza que peden acelerar o frenar el desarrollo de la agilidad.
-Los principios ágiles: asertividad, valoración del talento, claridad, confianza y muchos las dan como resultado inteligencia colectiva y valores innnovadores.
 ### 3.2. Valores
+
+La cultura de la empresa se basa en sus características organizacionales y de gobernanza que peden acelerar o frenar el desarrollo de la agilidad.
+Los principios ágiles: asertividad, valoración del talento, claridad, confianza y muchos las dan como resultado inteligencia colectiva y valores innovadores.
+
 ### 3.3. Las personas y sus roles
 ### 3.4. Artefactos
 ### 3.5. Eventos 
