@@ -5,9 +5,11 @@
 ### 1.3. Desmontando la gestión de proyectos
 ### 1.4. Diferenciando prácticas de principios y valores
 ## 2. EL CICLO SCRUM
+### 2.1. Comprometidos e implicados
+### 2.2. Roles
+### 2.3. Artefactos
 
-
-### Herramientas elementales que ayudan a los roles durante los eventos. 
+Herramientas elementales que ayudan a los roles durante los eventos. 
 `Artefactos extendidos`
 * Pila de producto: prioriza todo aquello que quiere el cliente, supone trabajo par el equipo. Información que evoluciona y mantiene la comunicación. Organizadas según nivel de urgencia.
 * Pila del sprint: lista para monitorizar el avance, vigilar riesgos y problemas. Pertenece a los desarrolladores. Debe marcar el avance hacia el producto final.
@@ -17,7 +19,7 @@
 *Definition of Ready: una historia se encuentra lista para ser descompuesta en tareas e incluida en un sprint.
 *Definition of Done: trabajo terminado 
 `Incremento`: parte del producto producida en un sprint que se considera entregable al cliente.
-
+Información que evoluciona y mantiene la comunicación. Organizadas según nivel de 
 Prácticas y actividades que forman la rutina de trabajo en scrum: 
 
 -Sprint: parte fundamental , se divide el trabajo en sprints que tienen que mantener un ritmo de avance continuo, que no supere las 4 semanas. Se puede explicar como la construcción del incremento.
@@ -28,8 +30,7 @@ Prácticas y actividades que forman la rutina de trabajo en scrum:
                    - ¿Qué se puede hacer en el sprint?
                    -  ¿Cómo se va a realizar el trabajo seleccionado?
 
-EVENTOS
-
+### 2.4. Eventos 
 
 Dividir la reunión en dos partes:
   - **Primera** **parte:** el responsable es el propietario del producto. Expone las historias de usuario de mayor prioridad, explica qué se necesita. El objetivo es que todo el personal comprenda el incremente obtenido tras terminar un sprint.
@@ -42,6 +43,8 @@ Las herramientas de estimación desean poder planificar la duración de cada spr
 Necesario medir el trabajo para registrar lo que ya se ha hecho o para saber cuál es el que se debe realizar. Medir el trabajo ya realizado se puede hacer mediante:
 - Historias completadas 
 - Tiempo de trabajo
+
+### 2.5. Medición y estimación ágil
 
 La gestión ágil de proyectos resta el trabajo hecho con el tiempo previsto. El grado de avance se determina por el trabajo que queda pendiente.
 Scrum mide el trabajo:
@@ -57,17 +60,16 @@ Se puede estimar la velocidad ya que es igual a la cantidad de trabajo realizado
 **Tiempo real y tiempo ideal**
 Cuando se calcula el calendario de un sprint se estima el esfuerzo en tiempo ideal, sin ninguna oposición o distracción. El tiempo real tiene en cuenta todos lo factores que pueden afectar a la duración de un sprint.
 
+## 3. PRINCIPIOS Y VALORES SCRUM
+### 3.1. Principios
 
-**PRINCIPIOS Y VALORES SCRUM**
+Las práctica y las herramientas anteriormente vistas no funcionan sin la ayuda de unos principios y valores. No son pautas que garantizan resultados efectivos .
+Los modelos de gestión facilitan el desarrollo de estos principios y valores, y estos dependen de cada empresa.
+El objetivo es que la organización sea ágil, capaz de avanzar en situaciones de trabajo tanto innovadoras como inestables.
 
-Las práctica y las herramientas anteriormebte vistas no funcionan sin la ayuda de unos principios y valores. No son pautas que garantizan resultados efectivos .
-Los modelos de gestión dacilitan el desarrollo de estos principios y valores, y estos ddepednden de cada empresa.
-El objetivo es que la organización sea ágil, capaz de avanzar en situaciones de trabajo tanto innnovadoras como inestables.
-
-**Principios**:
 - **Entrega de valor:** entrega temprana y continua con valor al cliente.
 - **Mejora continua:** reflexión sobre los métodos de trabajo (efectividad y adaptación), así como la mejora de los productos y servicios.
-- **Desarollo iterativo e incremental:**  el producto final se construye desde un mínimo sobre el que se añade incrementos.
+- **Desarrollo iterativo e incremental:**  el producto final se construye desde un mínimo sobre el que se añade incrementos.
 - **Ritmo de trabajo sostenible:** alcanzar un ritmo de trabajo constante.
 - **Atención continua a la excelencia:** técnicas que garantizan la calidad de los productos y servicios, además de detectar errores.
 - **Operativa visible:** se comparte la información para facilitar la colaboración e identificar problemas de forma temprana.
@@ -76,3 +78,10 @@ El objetivo es que la organización sea ágil, capaz de avanzar en situaciones d
 
 La cultura de la empresa se basa en sus características organizacionales y de gobernanza que peden acelerar o frenar el desarrollo de la agilidad.
 Los principios ágiles: asertividad, valoración del talento, claridad, confianza y muchos ,ás dan como resultado inteligencia colectiva y valores innnovadores.
+### 3.2. Valores
+### 3.3. Las personas y sus roles
+### 3.4. Artefactos
+### 3.5. Eventos 
+### 3.6. Prácticas para flexibilizar scrum
+
+
