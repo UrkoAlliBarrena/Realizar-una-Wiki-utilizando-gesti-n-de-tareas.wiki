@@ -52,3 +52,19 @@ Se puede estimar la velocidad ya que es igual a la cantidad de trabajo realizado
 
 **Tiempo real y tiempo ideal**
 Cuando se calcula el calendario de un sprint se estima el esfuerzo en tiempo ideal, sin ninguna oposición o distracción. El tiempo real tiene en cuenta todos lo factores que pueden afectar a la duración de un sprint.
+
+
+**PRINCIPIOS Y VALORES SCRUM**
+
+Las práctica y las herramientas anteriormebte vistas no funcionan sin la ayuda de unos principios y valores. No son pautas que garantizan resultados efectivos .
+Los modelos de gestión dacilitan el desarrollo de estos principios y valores, y estos ddepednden de cada empresa.
+El objetivo es que la organización sea ágil, capaz de avanzar en situaciones de trabajo tanto innnovadoras como inestables.
+**Principios**:
+- **Entrega de valor:** entrega temprana y continua con valor al cliente.
+- **Mejora continua:** reflexión sobre los métodos de trabajo (efectividad y adaptación), así como la mejora de los productos y servicios.
+- **Desarollo iterativo e incremental:**  el producto final se construye desde un mínimo sobre el que se añade incrementos.
+- **Ritmo de trabajo sostenible:** alcanzar un ritmo de trabajo constante.
+- **Atención continua a la excelencia:** técnicas que garantizan la calidad de los productos y servicios, además de detectar errores.
+- **Operativa visible:** se comparte la información para facilitar la colaboración e identificar problemas de forma temprana.
+- **Cadencia y sincronización global:** cuando se sincronizan varios equipos que trabajan en productos o servicios relacionados para fijar reuniones y fechas de entrega.
+- **Personas sobre procesos:** inteligencia colectiva del equipo que recae en la calidad del producto.
