@@ -1,1 +1,3 @@
-Welcome to the Realizar-una-Wiki-utilizando-gesti-n-de-tareas wiki!
+**Urko Alli Barrena**
+**Victoria García Lovelle**
+**Ainhoa Soler Fernandez**
