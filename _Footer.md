@@ -24,6 +24,7 @@ Scrum es un modelo ágil de desarrollo basado en equipos autónomos, estrategia 
 Para simplificar la gestión de proyectos, se pueden utilizar tres conceptos y dos modelos de gestión: desarrollo completo o incremental, trabajo secuencial o concurrente, y conocimiento basado en procesos o en personas. Scrum es un modelo ágil que utiliza desarrollo incremental, trabajo concurrente, conocimiento basado en personas y equipos autogestionados.
 ### 1.4. Diferenciando prácticas de principios y valores
 Para trabajar con Scrum, es importante seguir el marco estándar descrito en los manuales, incluyendo roles, artefactos y eventos. Una vez que se logra un flujo iterativo, es posible adaptar y mejorar prácticas basándose en los principios y valores de Scrum y las características del proyecto o equipo. La segunda parte del manual se enfoca en cómo avanzar más allá de las prácticas iniciales.
+
 ## 2. EL CICLO SCRUM
 ### 2.1. Comprometidos e implicados
 En Scrum, se diferencia entre "comprometidos" e "implicados". Los primeros son aquellos que intervienen directamente en la construcción del producto o desarrollo del servicio, mientras que los segundos son otras partes interesadas, como dirección, gerencia, marketing, etc. Los comprometidos son comparados a cerdos y los implicados a gallinas, como ilustra la historia de una gallina y un cerdo que consideran abrir un restaurante juntos, pero el cerdo decide que él estaría realmente comprometido mientras que la gallina solo estaría implicada.
